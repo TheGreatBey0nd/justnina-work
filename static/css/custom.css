@@ -39,6 +39,10 @@
   padding-top: 110px;
 }
 
+.rad-showcase .platform-links {
+  margin-top: 1.25rem;
+}
+
 .contact__submit-button {
   display: block;
   margin-top: 0;
