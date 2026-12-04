@@ -17,6 +17,10 @@ Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Des
 **Wie erfassen wir Ihre Daten?**  
 Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich z. B. um Daten handeln, die Sie in ein Kontaktformular eingeben. Andere Daten werden automatisch beim Besuch der Website durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z. B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs).
 
+### Kontaktformular
+
+Wenn Sie das Kontaktformular absenden, werden die eingegebenen Angaben (Name, E-Mail-Adresse und Nachricht) über Formspree, Inc. entgegengenommen und an uns weitergeleitet. Laut Formspree können Daten in den USA und anderen Ländern verarbeitet werden. Weitere Informationen finden Sie in der [Datenschutzerklärung von Formspree](https://formspree.io/legal/privacy-policy/).
+
 ## 2. Hosting
 
 Wir hosten die Inhalte unserer Website bei folgendem Anbieter:

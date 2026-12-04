@@ -5,14 +5,14 @@
             <h2 class="contact__section-title">{{ hugo.Data.homepage.contact.title }}</h2>
             <div class="row pt-2">
                 <div class="col-12 col-lg-7">
-                    <form id="contact-form" action="{{ hugo.Data.homepage.contact.form.action }}" method="{{ hugo.Data.homepage.contact.form.method }}"{{ with hugo.Data.homepage.contact.emailjs }}{{ if .enable }} data-emailjs-enabled="true" data-emailjs-service-id="{{ .service_id }}" data-emailjs-template-id="{{ .template_id }}" data-emailjs-public-key="{{ .public_key }}"{{ end }}{{ end }}>
+                    <form id="contact-form" action="{{ hugo.Data.homepage.contact.form.action }}" method="{{ hugo.Data.homepage.contact.form.method }}">
                         <div class="row">
                             <div class="col-12 col-sm-6">
-                                <input type="text" name="from_name" id="full_name"
+                                <input type="text" name="name" id="full_name"
                                        placeholder="{{ hugo.Data.homepage.contact.form.full_name }}" required/>
                             </div>
                             <div class="col-12 col-sm-6">
-                                <input type="email" name="reply_to" id="email"
+                                <input type="email" name="email" id="email"
                                        placeholder="{{ hugo.Data.homepage.contact.form.email }}" required/>
                             </div>
                         </div>
@@ -22,7 +22,6 @@
                                           cols="30" rows="3" placeholder="{{ hugo.Data.homepage.contact.form.message }}" required></textarea>
                             </div>
                         </div>
-                        <p class="contact__form-status" role="status" aria-live="polite"></p>
                     </form>
                 </div>
                 <div class="col-12 col-lg-5 contact__info">
@@ -35,10 +34,4 @@
         </div>
     </div>
 </section>
-{{ with hugo.Data.homepage.contact.emailjs }}
-{{ if .enable }}
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script src="{{ "js/emailjs-contact.js" | absURL }}"></script>
-{{ end }}
-{{ end }}
 {{ end }}
