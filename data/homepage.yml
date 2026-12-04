@@ -252,7 +252,7 @@ contact:
     email: "Email Address"
     message: "Deine Nachricht"
   email:
-    title: "E-Mail"
+    title: "Oder direkt per E-Mail"
     email: '<a href="mailto:kontakt@justnina.de">kontakt@justnina.de</a>'
   button:
     icon: "icon-mail-fill"
