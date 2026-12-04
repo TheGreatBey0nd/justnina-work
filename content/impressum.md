@@ -3,27 +3,21 @@ title: "Impressum"
 draft: false
 ---
 
-## Angaben gemäß § 5 TMG
+## Angaben gemäß § 5 DDG
 
-Nina Mustermann  
-Musterstraße 1  
-12345 Musterstadt  
+Nina C. Schulze\
+Rotenbeek 31\
+24211 Postfeld
 
 ## Kontakt
 
-Telefon: +49 (0) 123 456789  
-E-Mail: info@beispiel.de  
+E-Mail: [kontakt@justnina.de](mailto:kontakt@justnina.de)
 
 ## Redaktionell verantwortlich
 
-Nina Mustermann  
-Musterstraße 1  
-12345 Musterstadt  
-
-## EU-Streitschlichtung
-
-Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: [https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).  
-Unsere E-Mail-Adresse finden Sie oben im Impressum.
+Nina C. Schulze\
+Rotenbeek 31\
+24211 Postfeld
 
 ## Verbraucherstreitbeilegung/Universalschlichtungsstelle
 

@@ -41,12 +41,11 @@ Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ern
 
 Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
 
-Nina Mustermann  
-Musterstraße 1  
-12345 Musterstadt  
+Nina C. Schulze\
+Rotenbeek 31\
+24211 Postfeld
 
-Telefon: +49 (0) 123 456789  
-E-Mail: info@beispiel.de  
+E-Mail: [kontakt@justnina.de](mailto:kontakt@justnina.de)
 
 ### Widerruf Ihrer Einwilligung zur Datenverarbeitung
 

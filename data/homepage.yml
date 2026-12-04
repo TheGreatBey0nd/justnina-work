@@ -251,15 +251,9 @@ contact:
     full_name: "Name"
     email: "Email Address"
     message: "Deine Nachricht"
-  phone:
-    title: "Telefon"
-    number: "0176 123 456 78"
   email:
     title: "E-Mail"
-    email: '<a href="mailto:team@example.com">team@example.com</a>'
-  address:
-    title: "Adresse"
-    address: "Musterstraße<br />12345 Musterstadt<br />Deutschland"
+    email: '<a href="mailto:kontakt@justnina.de">kontakt@justnina.de</a>'
   button:
     icon: "icon-mail-fill"
     btnText: "Senden"
