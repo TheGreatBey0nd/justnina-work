@@ -216,3 +216,8 @@
 .video-card p {
   margin-bottom: 0;
 }
+
+/* Keep the animated showcase above the following section's negative-margin overlap. */
+.rad-showcase {
+  z-index: 1;
+}
